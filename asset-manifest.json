@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/dass_portfolio/static/css/main.79fb2412.css",
+    "main.js": "/dass_portfolio/static/js/main.0b93bcaa.js",
+    "static/js/453.e8180d91.chunk.js": "/dass_portfolio/static/js/453.e8180d91.chunk.js",
+    "static/media/myimg(1).png": "/dass_portfolio/static/media/myimg(1).d241f16351c53ea64a75.png",
+    "static/media/Screenshot.png": "/dass_portfolio/static/media/Screenshot.96a7e28df087d6c2fc5c.png",
+    "static/media/contact.jpg": "/dass_portfolio/static/media/contact.54a24c7f22e5543a2cd4.jpg",
+    "static/media/djrest.png": "/dass_portfolio/static/media/djrest.a43a34e8e2cbc1411e48.png",
+    "static/media/bachelor.jpg": "/dass_portfolio/static/media/bachelor.4a328f780a3051553d14.jpg",
+    "static/media/django.png": "/dass_portfolio/static/media/django.ab356dc74f132f7e55d0.png",
+    "index.html": "/dass_portfolio/index.html",
+    "main.79fb2412.css.map": "/dass_portfolio/static/css/main.79fb2412.css.map",
+    "main.0b93bcaa.js.map": "/dass_portfolio/static/js/main.0b93bcaa.js.map",
+    "453.e8180d91.chunk.js.map": "/dass_portfolio/static/js/453.e8180d91.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.79fb2412.css",
+    "static/js/main.0b93bcaa.js"
+  ]
+}
