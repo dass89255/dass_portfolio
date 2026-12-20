@@ -121,7 +121,7 @@ useEffect(() => {
         </p>
         <h1 className="hline2"></h1>
         <h3 className="hfive">Welcome to my portfolio</h3>
-        <a href="/Dass_V_Full_Stack_Developer.pdf" download="Dass_V_Full_Stack_developer.pdf" className="resume_btn">
+        <a href="/Dass_V_Full_Stack_Developer.pdf" download="Dass_V_Full_Stack_Developer.pdf" className="resume_btn">
         <FaDownload className="Download-Icon"/>
         <span>Download Resume</span>
       </a>
